@@ -1,0 +1,7 @@
+node_modules
+dist
+client/dist
+server/dist
+packages/shared/dist
+server/data
+pnpm-lock.yaml
